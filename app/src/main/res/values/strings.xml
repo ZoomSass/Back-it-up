@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Back It Up</string>
+    <string name="service_desc">When you unfold your locked phone and the PIN pad appears, Back It Up presses Back once so your lock screen shows instead. It only acts on the lock screen for a few seconds after an unfold, and never reads or enters your PIN.</string>
+</resources>
